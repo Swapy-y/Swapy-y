@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/main/header.svg" width="100%" alt="Sleek Hero">
+<img src="https://raw.githubusercontent.com/USERNAME/REPOSITORY/BRANCH/header.svg" width="100%" alt="Sleek Hero">
 
 <br/>
 
@@ -6,4 +6,4 @@
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/main/footer.svg" width="100%" alt="Sleek Wave">
+<img src="https://raw.githubusercontent.com/USERNAME/REPOSITORY/BRANCH/footer.svg" width="100%" alt="Sleek Wave">
